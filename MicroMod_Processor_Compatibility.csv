@@ -1,0 +1,62 @@
+﻿Header,Pin,Signal,MicroMod pad,Processors that list it (of 8),Artemis,Teensy,ESP32,RP2040,SAMD51,nRF52840,STM32,Alorium Sno
+1,1,I2C_SDA,12,8,D40 [SDA],18 [A4 (PWM)/I2C_SDA],21 [SDA],GPIO4 [I2C_SDA],35 [I2C_SDA],8 [I2C_SDA],PB11 [I2C_SDA (I/0)],SDA
+1,2,I2C_SCL,14,8,D39 [SCL],19 [A5 (PWM)/I2C_SCL],22 [SCL],GPIO5 [I2C_SCL],34 [I2C_SCL],11 [I2C_SCL],PB10 [I2C_SCL (I/0)],SCL
+1,3,I2C_INT#,16,8,D2 [I 2 C_Interrupt],29 [PWM/I2C_INT],4 [I 2 C Interrupt],GPIO8 (same pin as UART2_TX) [TX2/I2C_ INT],D12 [I2C_INT],15 [I2C_INT],PB1 [I2C_INT#],D32
+1,5,I2C1_SDA,51,7,D9 [SDA1],25 [I2C_SDA1/A11 (PWM)],"26 (same pin as G2, AUD_BCLK) [SDA1/G2/AUD_BCLK]",Not listed,37 (same pin as UART2_RX) [I2C_SDA1/UART_RX2],33 [I2C_SDA1],PB7 [I2C_SDA1 (I/O)],D8
+1,6,I2C1_SCL,53,7,D8 [SCL1],24 [I2C_SCL1/A10 (PWM)],"25 (same pin as G1, AUD_LRCLK) [SCL1/G1/AUD_LRCLK]",Not listed,36 (same pin as UART2_TX) [I2C_SCL1/UART_TX2],24 [I2C_SCL1],PB6 [I2C_SCL1 (I/O)],D9
+1,7,UART1_TX,17,8,A12 (same pin as G9) [TX1/ADC_D-],1 [UART_TX1/PWM],"17 (same pin as G3, AUD_OUT) [G3/TX1/AUD_OUT]",GPIO0 [UART_TX1],32 [UART_TX1],35 [UART_TX1],PA9 [UART_TX1 (0)],D39
+1,8,UART1_RX,19,8,D25 [RX1],0 [UART_RX1],"16 (same pin as G4, AUD_IN) [G4/RX1/AUD_IN]",GPIO1 [UART_RX1],33 [UART_RX1],42 [UART_RX1],PA10 [UART_RX1 (I)],D38
+1,9,UART1_RTS,13,4,D10 [RTS1],Not listed,Not listed,GPIO3 (same pin as AUD_BCLK) [UART_RTS1/AUD_BCLK],Not listed,34 [UART_RTS1],Not listed,D41
+1,10,UART1_CTS,15,4,D17 [CTS1],Not listed,Not listed,GPIO2 (same pin as AUD_LRCLK) [UART_CTS1/AUD_LRCLK],Not listed,41 [UART_CTS1],Not listed,D40
+1,11,UART2_TX,22,5,Not listed,17 [A3 (Input Only)/UART_TX2],Not listed,GPIO8 (same pin as I2C_INT#) [I2C_ INT/UART_TX2],36 (same pin as I2C1_SCL) [I2C_SCL1/UART_TX2],39 [UART_TX2],Not listed,D29
+1,12,UART2_RX,20,5,Not listed,16 [A2 (Input Only)/UART_RX2],Not listed,GPIO9 (same pin as SDIO_D3) [SPI_ CS 1/SDIO_DAT3/UART_RX2],37 (same pin as I2C1_SDA) [I2C_SDA1/UART_RX2],37 [UART_RX2],Not listed,D30
+1,14,PAYLOAD_EN,none,8,Made by the Main Board,Made by the Main Board,Made by the Main Board,Made by the Main Board,Made by the Main Board,Made by the Main Board,Made by the Main Board,Made by the Main Board
+1,15,STACK_CS1#,none,8,Made by the Main Board chip-select switch,Made by the Main Board chip-select switch,Made by the Main Board chip-select switch,Made by the Main Board chip-select switch,Made by the Main Board chip-select switch,Made by the Main Board chip-select switch,Made by the Main Board chip-select switch,Made by the Main Board chip-select switch
+1,16,RESET#,6,8,RESET,ON/OFF [RESET# (Open Drain)],RESET,RESET,RESET# (Open Drain),RESET# (Open Drain),RESET# (I - Open Drain),EXT_RESET
+1,17,BOOT#,11,6,BOOT,PROG [BOOT (Open Drain)],BOOT,BOOT,Not listed,BOOT (Open Drain),BOOT0 [BOOT# (I - Open Drain)],Not listed
+1,18,STACK_CS2#,none,8,Made by the Main Board chip-select switch,Made by the Main Board chip-select switch,Made by the Main Board chip-select switch,Made by the Main Board chip-select switch,Made by the Main Board chip-select switch,Made by the Main Board chip-select switch,Made by the Main Board chip-select switch,Made by the Main Board chip-select switch
+1,19,SWDIO,23,6,D21 [SWDIO],Not listed,Not listed,SWDIO,SWDIO,SWDIO,PA13 [SWDIO],D36
+1,20,SWDCK,21,6,D20 [SWDCK],Not listed,Not listed,SWDCK,SWDCK,SWDCK,PA14 [SWCLK],D37
+1,21,D0,10,8,D0 [D0],4 [PWM/D0],14 [D0],GPIO6 [D0],D0 [D0],27 [D0],PC0 [D0],D33
+1,22,D1,18,8,D1 [D1],5 [PWM/D1],27 [CAM_TRIG/D1],GPIO7 [D1],D1 [D1],40 [D1],PC1 [D1],D31
+1,23,PWM0,32,8,D44 [PWM0],3 [PWM0],13 [PWM0],GPIO13 [PWM0],19 [A2/PWM0],6 [PWM0],PC6 [PWM0],D28
+1,24,PWM1,47,8,D45 [PWM1],2 [PWM1],12 [PWM1],GPIO24 (same pin as AUD_MCLK) [PWM1/AUD_MCLK],20 [PWM1/A3],16 [PWM1],PC7 [PWM1],D25
+1,27,A0,34,8,A32 [ADC0],14 [PWM/A0],34 [A0],GPIO26 [A0],17 [DAC/A0],A0 [A0],PC5 [A0],A0
+1,28,A1,38,8,A35 [ADC1],15 [PWM/A1],35 [A1],GPIO27 [A1],18 [A1],A1 [A1],PB0 [A1],A1
+1,29,G0,40,8,A16 [G0],40 [G0],15 [G0],GPIO16 [G0],D2 [G0],29 [G0],PD2 [G0 / BUS0],A2
+1,30,G1,42,8,A33 [G1],41 [G1],"25 (same pin as I2C1_SCL, AUD_LRCLK) [AUD_LRCLK/SCL1/G1]",GPIO17 [G1],D3 [G1],3 [G1],PA8 [G1 / BUS1],A3
+1,31,G2,44,8,A34 [G2],42 [G2],"26 (same pin as I2C1_SDA, AUD_BCLK) [AUD_BCLK/SDA1/G2]",GPIO18 [G2],D4 [G2],45 [G2],PA0 [G2 / BUS2],A4
+1,32,G3,46,8,D27 [G3],43 [G3],"17 (same pin as UART1_TX, AUD_OUT) [AUD_OUT/TX1/G3]",GPIO19 [G3],D5 [G3],44 [G3],PC8 [G3 / BUS3],A5
+1,33,G4,48,8,D28 [G4],44 [G4],"16 (same pin as UART1_RX, AUD_IN) [AUD_IN/RX1/G4]",GPIO20 (same pin as SPI_SDI) [G4/SPI_CIPO],D6 [G4],43 [G4],PC9 [G4 / BUS4],D0
+1,34,G5,73,8,A29 [G5],45 [G5],32 [G5/RTC],GPIO21 (same pin as SPI_CS0#),D7 [G5],17 [G5],PC13 [G5 / BUS5],D1
+1,35,G6,71,8,D14 [G6],6 [G6/PWM],33 [G6/RTC],GPIO22 (same pin as SPI_SCK),D8 [G6],38 [G6],PC2 [G6 / BUS6],D2
+1,36,G7,69,6,D15 [G7],9 [G7/PWM],Not listed,GPIO23 (same pin as SPI_SDO),D9 [G7],36 [G7],Not listed,D3
+1,37,G8,67,4,Not listed,26 [G8/A12 (Input only)],Not listed,Not listed,D10 [G8],46 [G8],Not listed,D4
+1,38,G9,65,6,A12 (same pin as UART1_TX) [TX1/ADC_D-],32 [G9],Not listed,GPIO28 [G9],D11 [G9],9 [G9/NFC1],Not listed,D5
+1,39,G10,63,6,A13 [ADC_D+],33 [G10/PWM],Not listed,GPIO25 [G10],Not listed,10 [G10/NFC2],PB13 [G10/HOST_VBUS],D6
+1,40,G11,8,4,Not listed,27 [A13 (Input Only)/G11],Not listed,Not listed,29 [HOST_ENABLE],Not listed,PB12 [G11/HOST_ID],D7
+2,7,5V_USB,9,4,Not listed,V_USB [USB_VIN],USB_VIN,USB_VIN,Not listed,USB_VIN,Not listed,Not listed
+2,8,USB_RAW,none,8,"Main Board USB-C port, not a processor pin","Main Board USB-C port, not a processor pin","Main Board USB-C port, not a processor pin","Main Board USB-C port, not a processor pin","Main Board USB-C port, not a processor pin","Main Board USB-C port, not a processor pin","Main Board USB-C port, not a processor pin","Main Board USB-C port, not a processor pin"
+2,15,RTC_3V,72,4,Not listed,RTC_3V_BATT,Not listed,3.3V,3.3V,RTC_3V_BATT,Not listed,Not listed
+2,16,BATT_SENSE,49,7,A31 [BATT_VIN / 3],22 [BATT_VIN / 3 (0 to 3.3V)/A8 (Input Only)],39 [BATT_VIN / 3],BATT_VIN,21 [A4],30 [BATT_VIN / 3 (0 to 3.3V)],BATT_VIN / 3 (I - ADC) (0 to 3.3V),Not listed
+2,17,CAN_H,none,8,From the CAN transceiver,From the CAN transceiver,From the CAN transceiver,From the CAN transceiver,From the CAN transceiver,From the CAN transceiver,From the CAN transceiver,From the CAN transceiver
+2,18,CAN_L,none,8,From the CAN transceiver,From the CAN transceiver,From the CAN transceiver,From the CAN transceiver,From the CAN transceiver,From the CAN transceiver,From the CAN transceiver,From the CAN transceiver
+2,20,STACK_CS3#,none,8,Made by the Main Board chip-select switch,Made by the Main Board chip-select switch,Made by the Main Board chip-select switch,Made by the Main Board chip-select switch,Made by the Main Board chip-select switch,Made by the Main Board chip-select switch,Made by the Main Board chip-select switch,Made by the Main Board chip-select switch
+2,21,SPI_SCK,57,8,D42 [SPI_SCK],13 [SPI_SCK/STAT LED / PWM],18 [SPI_SCK],GPIO22 (same pin as G6) [SPI_SCK/G6],46 [SPI_SCK],28 [SPI_SCK],PA5 [SPI_SCK (O)],D13
+2,22,SPI_SDO,59,8,D38 [SPI_COPI],11 [SPI_COPI/PWM],23 [SPI_COPI],GPIO23 (same pin as G7) [SPI_COPI/G7],45 [SPI_COPI],31 [SPI_COPI],PA7 [SPI_POCI (O)],D12
+2,23,SPI_SDI,61,8,D43 [SPI_CIPO],12 [SPI_CIPO/PWM],19 [SPI_CIPO],GPIO20 (same pin as G4) [SPI_CIPO/G4],47 [SPI_CIPO],2 [SPI_CIPO],PA6 [SPI_PICO (I)],D11
+2,25,SDIO_CMD,62,5,D7 [QSPI_CS/SPI_COPI1],37 [SDIO_CMD],Not listed,GPIO15 [SDIO_CMD/SPI_COPI1],Not listed,14 [SDIO_CMD/SPI_COPI1],Not listed,D46
+2,26,SDIO_CLK,60,5,D5 [QSPI_SCK/SPI_SCK1],36 [SDIO_SCK],Not listed,GPIO14 [SDIO_SCK/SPI_SCK1],Not listed,19 [SDIO_SCK/SPI_SCK1],Not listed,D47
+2,27,SDIO_D0,64,5,D6 [QSPI0/SPI_CIPO1],35 [SDIO_DATA0],Not listed,GPIO12 [SDIO_DATA0/SPI_CIPO1],Not listed,21 [SDIO_DATA0/SPI_CIPO1],Not listed,D45
+2,28,SDIO_D1,66,5,D26 [QSPI1],34 [SDIO_DATA1],Not listed,GPIO11 (same pin as AUD_IN) [AUD_IN/SDIO_DATA1],Not listed,22 [SDIO_DATA1],Not listed,D44
+2,29,SDIO_D2,68,5,D4 [QSPI2],38 [SDIO_DATA2],Not listed,GPIO10 (same pin as AUD_OUT) [AUD_OUT/SDIO_DATA2],Not listed,23 [SDIO_DATA2],Not listed,D43
+2,30,SDIO_D3,70,5,D23 [QSPI3/SPI_CS1],39 [SDIO_DATA3],Not listed,GPIO9 (same pin as UART2_RX) [SPI_CS1/SDIO_DATA3],Not listed,32 [SDIO_DATA3/SPI_CS1],Not listed,D42
+2,31,AUD_MCLK,58,5,D18 (same pin as AUD_OUT) [CAM_MCLK],23 [A9 (PWM)/AUD_MCLK],Not listed,GPIO24 (same pin as PWM1) [AUD_MCLK/PWM1],43 [I2S_MCLK],Not listed,Not listed,D48
+2,32,AUD_BCLK,50,8,D37 [PDM_CLK],21 [A7 (Input Only)/AUD_BCLK],"26 (same pin as I2C1_SDA, G2) [AUD_BCLK/SDA1/G2]",GPIO3 (same pin as UART1_RTS) [AUD_BCLK/UART_RTS1],42 [I2S_CLK],25 [PDM_CLK],PB3 [AUD_BCLK],D24
+2,33,AUD_LRCLK,52,8,D36 [PDM_DATA],20 [A6 (Input Only)/AUD_LRCLK],"25 (same pin as I2C1_SCL, G1) [AUD_LRCLK/SCL1/G1]",GPIO2 (same pin as UART1_CTS) [AUD_LRCLK/CTS1],44 [I2S_FS],26 [PDM_DATA],PA4 [AUD_LRCLK],D23
+2,34,AUD_OUT,56,7,D18 (same pin as AUD_MCLK) [CAM_MCLK],7 [PWM/AUD_OUT],"17 (same pin as UART1_TX, G3) [AUD_OUT/TX1/G3]",GPIO10 (same pin as SDIO_D2) [AUD_OUT/SDIO_DAT2],40 [I2S_SDO],Not listed,PB4 [AUD_OUT],D49
+2,35,AUD_IN,54,7,A11 [CAM_PCLK],8 [PWM/AUD_IN],"16 (same pin as UART1_RX, G4) [AUD_IN/RX1/G4]",GPIO11 (same pin as SDIO_D1) [AUD_IN/SDIO_DAT1],41 [I2S_SDI],Not listed,PB5 [AUD_IN],D22
+2,37,USB_D+,3,8,USB_D+,USB_D+ [USB_D+],USB_D+,USB_D+,31 [USB_D+/USB_HOST_D+],USB_D+,PA12 [USB_D+],USB
+2,38,USB_D-,5,8,USB_D-,USB_D- [USB_D-],USB_D-,USB_D-,30 [USB_D-/USBHOST_D-],USB_D-,PA11 [USB_D-],USB
+2,39,USBHOST_D+,35,3,Not listed,USB2_D+ [USBHOST_D+],Not listed,Not listed,Not listed,Not listed,PB15 [USBHOST_D+],D35
+2,40,USBHOST_D-,37,3,Not listed,USB2_D- [USBHOST_D-],Not listed,Not listed,Not listed,Not listed,PB14 [USBHOST_D-],D34

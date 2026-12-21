@@ -1,0 +1,81 @@
+﻿Header,Pin,Signal,MicroMod pad,Can boards share it?,Core or optional,Processors that support it (of 8),Rule,ESP32 connection,RP2040 connection
+1,1,I2C_SDA,12,Yes,Core,8,Every device needs its own address; limit pull-ups,GPIO21,GPIO4
+1,2,I2C_SCL,14,Yes,Core,8,Every device needs its own address; limit pull-ups,GPIO22,GPIO5
+1,3,I2C_INT#,16,Yes,Optional,8,"Open-drain only: boards may pull low, never drive high",GPIO4,GPIO8 (same as UART2_TX)
+1,4,GND,"1, 7, 33, 36, 39, 45, 75",Yes,Core,8,Common ground,GND,GND
+1,5,I2C1_SDA,51,Yes,Optional,7,Every device needs its own address; limit pull-ups,"GPIO26 (same as G2, AUD_BCLK)",Not connected
+1,6,I2C1_SCL,53,Yes,Optional,7,Every device needs its own address; limit pull-ups,"GPIO25 (same as G1, AUD_LRCLK)",Not connected
+1,7,UART1_TX,17,No,Optional,8,Processor output. Extra boards may listen only,"GPIO17 (same as G3, AUD_OUT)",GPIO0
+1,8,UART1_RX,19,No,Optional,8,One board may transmit to the processor,"GPIO16 (same as G4, AUD_IN)",GPIO1
+1,9,UART1_RTS,13,No,Optional,4,Follows UART1 owner,Not connected,GPIO3 (same as AUD_BCLK)
+1,10,UART1_CTS,15,No,Optional,4,Follows UART1 owner,Not connected,GPIO2 (same as AUD_LRCLK)
+1,11,UART2_TX,22,No,Optional,5,Processor output. Extra boards may listen only,Not connected,GPIO8 (same as I2C_INT#)
+1,12,UART2_RX,20,No,Optional,5,One board may transmit to the processor,Not connected,GPIO9 (same as SDIO_D3)
+1,13,GND,"1, 7, 33, 36, 39, 45, 75",Yes,Core,8,Common ground,GND,GND
+1,14,PAYLOAD_EN,none,Yes,Core,8,One source: Main Board. High turns on the Payload Board; pulled low at startup,-,-
+1,15,STACK_CS1#,none,No,Core,8,"Driven by the Main Board. Spare, for one SPI board",-,-
+1,16,RESET#,6,Yes,Core,8,"Open-drain only: boards may pull low, never drive high",Reset,Reset
+1,17,BOOT#,11,Yes,Optional,6,"Open-drain only: boards may pull low, never drive high",Boot,Boot
+1,18,STACK_CS2#,none,No,Core,8,"Driven by the Main Board. Spare, for one SPI board",-,-
+1,19,SWDIO,23,No,Optional,6,"One debugger, one processor",Not connected,SWDIO
+1,20,SWDCK,21,No,Optional,6,"One debugger, one processor",Not connected,SWDCK
+1,21,D0,10,No,Optional,8,One owner. Function slot 0 already uses it,GPIO14,GPIO6
+1,22,D1,18,No,Optional,8,One owner. Function slot 1 already uses it,GPIO27,GPIO7
+1,23,PWM0,32,No,Optional,8,One owner. Function slot 0 already uses it,GPIO13,GPIO13
+1,24,PWM1,47,No,Optional,8,One owner. Function slot 1 already uses it,GPIO12,GPIO24 (same as AUD_MCLK)
+1,25,GND,"1, 7, 33, 36, 39, 45, 75",Yes,Core,8,Common ground,GND,GND
+1,26,GND,"1, 7, 33, 36, 39, 45, 75",Yes,Core,8,Common ground,GND,GND
+1,27,A0,34,No,Optional,8,One analog source. Function slot 0 already uses it,GPIO34,GPIO26
+1,28,A1,38,No,Optional,8,One analog source. Function slot 1 already uses it,GPIO35,GPIO27
+1,29,G0,40,No,Optional,8,One owner. Function slot 0 already uses it,GPIO15,GPIO16
+1,30,G1,42,No,Optional,8,One owner. Function slot 0 already uses it,"GPIO25 (same as I2C1_SCL, AUD_LRCLK)",GPIO17
+1,31,G2,44,No,Optional,8,One owner. Function slot 0 already uses it,"GPIO26 (same as I2C1_SDA, AUD_BCLK)",GPIO18
+1,32,G3,46,No,Optional,8,One owner. Function slot 0 already uses it,"GPIO17 (same as UART1_TX, AUD_OUT)",GPIO19
+1,33,G4,48,No,Optional,8,One owner. Function slot 0 already uses it,"GPIO16 (same as UART1_RX, AUD_IN)",GPIO20 (same as SPI_SDI)
+1,34,G5,73,No,Optional,8,One owner. Function slot 1 uses it when its switch is set that way,GPIO32,GPIO21 (same as SPI_CS0#)
+1,35,G6,71,No,Optional,8,One owner. Function slot 1 uses it when its switch is set that way,GPIO33,GPIO22 (same as SPI_SCK)
+1,36,G7,69,No,Optional,6,One owner. Function slot 1 already uses it,Not connected,GPIO23 (same as SPI_SDO)
+1,37,G8,67,No,Optional,4,One owner. Not used by the function slots,Not connected,Not connected
+1,38,G9,65,No,Optional,6,One owner. Not used by the function slots,Not connected,GPIO28
+1,39,G10,63,No,Optional,6,One owner. Not used by the function slots,Not connected,GPIO25
+1,40,G11,8,No,Optional,4,One owner. Not used by the function slots,Not connected,Not connected
+2,1,BATT_RAW,none,Yes,Core,8,One source: Power Board. Only the Main Board may connect to it,-,-
+2,2,BATT_RAW,none,Yes,Core,8,One source: Power Board. Only the Main Board may connect to it,-,-
+2,3,GND,"1, 7, 33, 36, 39, 45, 75",Yes,Core,8,Common ground,GND,GND
+2,4,GND,"1, 7, 33, 36, 39, 45, 75",Yes,Core,8,Common ground,GND,GND
+2,5,VSYS,none,Yes,Core,8,"One source: Main Board, after the remove-before-flight switch. USB or battery, about 3 to 5.25 V",-,-
+2,6,VSYS,none,Yes,Core,8,"One source: Main Board, after the remove-before-flight switch. USB or battery, about 3 to 5.25 V",-,-
+2,7,5V_USB,9,Yes,Optional,Supplied by Main Board,"One source: Main Board, after the remove-before-flight switch",USB_VIN,USB_VIN
+2,8,USB_RAW,none,Yes,Optional,Supplied by Main Board,"One source: Main Board USB-C, through a fuse, before the remove-before-flight switch. Only the Power Board battery charger may use it",-,-
+2,9,GND,"1, 7, 33, 36, 39, 45, 75",Yes,Core,8,Common ground,GND,GND
+2,10,GND,"1, 7, 33, 36, 39, 45, 75",Yes,Core,8,Common ground,GND,GND
+2,11,3V3,"2, 74",Yes,Core,8,"One source: Main Board regulator, 1 A total",3.3 V,3.3 V
+2,12,3V3,"2, 74",Yes,Core,8,"One source: Main Board regulator, 1 A total",3.3 V,3.3 V
+2,13,3V3,"2, 74",Yes,Core,8,"One source: Main Board regulator, 1 A total",3.3 V,3.3 V
+2,14,3V3,"2, 74",Yes,Core,8,"One source: Main Board regulator, 1 A total",3.3 V,3.3 V
+2,15,RTC_3V,72,Yes,Optional,Supplied by Main Board,"One source: a coin cell on the Main Board, through a diode. RP2040 and SAMD51 tie this pad to 3.3 V",Not connected,3.3 V
+2,16,BATT_SENSE,49,Yes,Optional,7,"Read only. BATT_RAW divided by 3, by one divider on the Main Board that is off while 3V3 is off",GPIO39,BATT_VIN pad
+2,17,CAN_H,none,Yes,Core,8,"Links board processors and CAN devices. One transceiver per board; when two or more boards use CAN, connect exactly two terminations",-,-
+2,18,CAN_L,none,Yes,Core,8,"Links board processors and CAN devices. One transceiver per board; when two or more boards use CAN, connect exactly two terminations",-,-
+2,19,GND,"1, 7, 33, 36, 39, 45, 75",Yes,Core,8,Common ground,GND,GND
+2,20,STACK_CS3#,none,No,Core,8,"Driven by the Main Board. Spare, for one SPI board",-,-
+2,21,SPI_SCK,57,Yes,Core,8,Each device needs its own chip select,GPIO18,GPIO22 (same as G6)
+2,22,SPI_SDO,59,Yes,Core,8,Each device needs its own chip select,GPIO23,GPIO23 (same as G7)
+2,23,SPI_SDI,61,Yes,Core,8,Each device must release this line when not selected,GPIO19,GPIO20 (same as G4)
+2,24,GND,"1, 7, 33, 36, 39, 45, 75",Yes,Core,8,Common ground,GND,GND
+2,25,SDIO_CMD,62,No,Optional,5,"One SDIO card. As SPI1_SDO, function slot 1 uses it",Not connected,GPIO15
+2,26,SDIO_CLK,60,No,Optional,5,"One SDIO card. As SPI1_SCK, function slot 1 uses it",Not connected,GPIO14
+2,27,SDIO_D0,64,No,Optional,5,One SDIO card. Also SPI1_SDI,Not connected,GPIO12
+2,28,SDIO_D1,66,No,Optional,5,One SDIO card. Can be switched to slot 1 power enable,Not connected,GPIO11 (same as AUD_IN)
+2,29,SDIO_D2,68,No,Optional,5,One SDIO card. Can be switched to slot 0 power enable,Not connected,GPIO10 (same as AUD_OUT)
+2,30,SDIO_D3,70,No,Optional,5,"One SDIO card. Also SPI_CS1#, which function slot 1 uses",Not connected,GPIO9 (same as UART2_RX)
+2,31,AUD_MCLK,58,No,Optional,5,One driver. Extra boards may listen only,Not connected,GPIO24 (same as PWM1)
+2,32,AUD_BCLK,50,No,Optional,8,One driver. Extra boards may listen only,"GPIO26 (same as G2, I2C1_SDA)",GPIO3 (same as UART1_RTS)
+2,33,AUD_LRCLK,52,No,Optional,8,One driver. Extra boards may listen only,"GPIO25 (same as G1, I2C1_SCL)",GPIO2 (same as UART1_CTS)
+2,34,AUD_OUT,56,No,Optional,7,One driver. Extra boards may listen only,"GPIO17 (same as G3, UART1_TX)",GPIO10 (same as SDIO_D2)
+2,35,AUD_IN,54,No,Optional,7,One board may drive it,"GPIO16 (same as G4, UART1_RX)",GPIO11 (same as SDIO_D1)
+2,36,GND,"1, 7, 33, 36, 39, 45, 75",Yes,Core,8,Common ground,GND,GND
+2,37,USB_D+,3,No,Optional,8,One host and one device. Main Board USB-C already uses it,USB (via serial converter),USB
+2,38,USB_D-,5,No,Optional,8,One host and one device. Main Board USB-C already uses it,USB (via serial converter),USB
+2,39,USBHOST_D+,35,No,Optional,3,One device. Function slot 0 already uses it,Not connected,Not connected
+2,40,USBHOST_D-,37,No,Optional,3,One device. Function slot 0 already uses it,Not connected,Not connected
