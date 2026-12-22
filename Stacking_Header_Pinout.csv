@@ -12,7 +12,7 @@
 1,11,UART2_TX,22,No,Optional,5,Processor output. Extra boards may listen only,Not connected,GPIO8 (same as I2C_INT#)
 1,12,UART2_RX,20,No,Optional,5,One board may transmit to the processor,Not connected,GPIO9 (same as SDIO_D3)
 1,13,GND,"1, 7, 33, 36, 39, 45, 75",Yes,Core,8,Common ground,GND,GND
-1,14,PAYLOAD_EN,none,Yes,Core,8,One source: Main Board. High turns on the Payload Board; pulled low at startup,-,-
+1,14,PAYLOAD_EN,none,Yes,Core,8,One source: Main Board. High turns on the Payload Board; pulled low by a resistor on the Payload Board,-,-
 1,15,STACK_CS1#,none,No,Core,8,"Driven by the Main Board. Spare, for one SPI board",-,-
 1,16,RESET#,6,Yes,Core,8,"Open-drain only: boards may pull low, never drive high",Reset,Reset
 1,17,BOOT#,11,Yes,Optional,6,"Open-drain only: boards may pull low, never drive high",Boot,Boot
@@ -74,7 +74,7 @@
 2,33,AUD_LRCLK,52,No,Optional,8,One driver. Extra boards may listen only,"GPIO25 (same as G1, I2C1_SCL)",GPIO2 (same as UART1_CTS)
 2,34,AUD_OUT,56,No,Optional,7,One driver. Extra boards may listen only,"GPIO17 (same as G3, UART1_TX)",GPIO10 (same as SDIO_D2)
 2,35,AUD_IN,54,No,Optional,7,One board may drive it,"GPIO16 (same as G4, UART1_RX)",GPIO11 (same as SDIO_D1)
-2,36,GND,"1, 7, 33, 36, 39, 45, 75",Yes,Core,8,Common ground,GND,GND
+2,36,QWIIC_3V3,none,Yes,Core,8,"One source: Main Board Qwiic regulator, 500 mA total, after the remove-before-flight switch. Powers every Qwiic connector in the stack. Never join it to 3V3",-,-
 2,37,USB_D+,3,No,Optional,8,One host and one device. Main Board USB-C already uses it,USB (via serial converter),USB
 2,38,USB_D-,5,No,Optional,8,One host and one device. Main Board USB-C already uses it,USB (via serial converter),USB
 2,39,USBHOST_D+,35,No,Optional,3,One device. Function slot 0 already uses it,Not connected,Not connected
