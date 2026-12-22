@@ -1,4 +1,4 @@
-# MOSAIC Design Files
+# MOSAIC Design Specification
 
 The MOSAIC Design Document, and the published design data it references.
 
