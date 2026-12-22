@@ -6,7 +6,7 @@ The MOSAIC Design Document, and the published design data it references.
 |---|---|
 | `MOSAIC_Design_Document_Rev1.0.docx` | The MOSAIC Design Document, revision 1.0: the design philosophies and the rules every MOSAIC board, module, frame part, and program must follow, including the stacking header pinout and board layout. |
 | `Stacking_Header_Pinout.csv` | The 80 pins of the two core-board stacking headers: signal, MicroMod pad, whether boards can share it, core or optional, how many processors support it, the rule for its use, and the ESP32 and RP2040 connections. |
-| `MicroMod_Processor_Compatibility.csv` | For 61 of the 80 stacking header pins, the pin that each of the eight SparkFun MicroMod processors (Artemis, Teensy, ESP32, RP2040, SAMD51, nRF52840, STM32, Alorium Sno) connects to it. It leaves out GND and the supply pins that no processor connects to: BATT_RAW, VSYS, 3V3, and QWIIC_3V3. |
+| `MicroMod_Processor_Compatibility.csv` | For 61 of the 80 stacking header pins, the pin that each of the eight SparkFun MicroMod processors (Artemis, Teensy, ESP32, RP2040, SAMD51, nRF52840, STM32, Alorium Sno) connects to it. It leaves out the ground and main power pins (GND, BATT_RAW, VSYS, 3V3, and QWIIC_3V3), which are the same for every processor. |
 
 Header 1 is the 2 × 20 header on the south edge of a core board. Header 2 is the two 2 × 10 headers on the north edge: pins 1 to 20 are in the first part and pins 21 to 40 in the second. A `#` at the end of a signal name means the signal is active low.
 
