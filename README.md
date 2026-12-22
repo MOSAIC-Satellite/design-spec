@@ -1,9 +1,10 @@
 # MOSAIC Design Files
 
-Published design data referenced by the MOSAIC Design Document.
+The MOSAIC Design Document, and the published design data it references.
 
 | File | Contents |
 |---|---|
+| `MOSAIC_Design_Document_Rev1.0.docx` | The MOSAIC Design Document, revision 1.0: the design philosophies and the rules every MOSAIC board, module, frame part, and program must follow, including the stacking header pinout and board layout. |
 | `Stacking_Header_Pinout.csv` | The 80 pins of the two core-board stacking headers: signal, MicroMod pad, whether boards can share it, core or optional, how many processors support it, the rule for its use, and the ESP32 and RP2040 connections. |
 | `MicroMod_Processor_Compatibility.csv` | For each stacking header pin, the pin that each of the eight SparkFun MicroMod processors (Artemis, Teensy, ESP32, RP2040, SAMD51, nRF52840, STM32, Alorium Sno) connects to it. |
 
